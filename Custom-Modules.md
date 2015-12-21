@@ -19,3 +19,13 @@ Commands must extend `tk.wurst_client.commands.Cmd` and mods must extend `tk.wur
 You can specify module versions by adding the `@Module.ModuleInfo` annotation to your mod or command class(es).
 * The `version` parameter specifies your module's version.
 * The `minVersion` parameter specifies the minimum EvenWurse version that your module will run on.
+
+## FAQ ##
+#### Can I include multiple commands and/or mods in a single JAR?
+Yep!
+#### Do I have to include some sort of config file?
+Nope, EvenWurse scans the JAR file for all classes that extend `Mod` or `Cmd` and loads them automatically.
+#### Can I load a module that is not a mod or a command?
+Not yet, I'm working on it... 
+#### Can I reload modules while the client is active? 
+Sure, you need to be in game though. Once you are in-game, execute the built in command: `.reload`.
