@@ -15,7 +15,7 @@ Commands must extend `tk.wurst_client.commands.Cmd` and mods must extend `tk.wur
 8. Launch EvenWurse (or if you are in-game, execute `.reload`)
 9. EvenWurse will automatically scan the modules folder for modules and load them!
 
-### Module Versions ###
+## Module Versions ##
 You can specify module versions by adding the `@Module.ModuleInfo` annotation to your mod or command class(es).
 * The `version` parameter specifies your module's version.
 * The `minVersion` parameter specifies the minimum EvenWurse version that your module will run on.
