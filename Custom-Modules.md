@@ -1,0 +1,16 @@
+The EvenWurse client comes with support for custom modules.
+
+Custom modules can contain commands or mods which are loaded at runtime from JARs without the need for modification of the actual client.
+
+## Creating Custom Modules ##
+1. Download the EvenWurse Client JAR.
+2. Create a new project in your favourite Java IDE.
+3. Import the EvenWurse Client JAR into the project as an external library.
+4. Create a new command or mod that extends their respective classes.
+Commands must extend `tk.wurst_client.commands.Cmd` and mods must extend `tk.wurst_client.mods.Mod`
+5. Modules can override `onLoad()` and `onUnload()` to do stuff when they are loaded and when they are unloaded.
+**NOTE:** Do not create constructors. Do **EVERYTHING** in the `onLoad()` instead!
+6. Export the module as a JAR file (do **NOT** include the EvenWurse client in that JAR).
+7. Drag the exported JAR file into: `{MINECRAFT_FOLDER}/wurst/modules` (or you can launch the EvenWurse client and click Module Folder to open the modules folder)
+8. Launch EvenWurse (or if you are in-game, execute `.reload`)
+9. EvenWurse will automatically scan the modules folder for modules and load them!
