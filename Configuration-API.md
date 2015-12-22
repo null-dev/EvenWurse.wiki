@@ -2,6 +2,8 @@ The configuration API allows module developers to use a single, unified API to s
 
 The configuration API is accessible using the class `tk.wurst_client.api.ModuleConfiguration` and should be self explanatory.
 
+Users can edit the configuration of modules in-game at: `Pause Menu -> Wurst Options -> Module Config`
+
 ##  Configuration API Quickstart ##
 1. Add the `ModuleInfo` annotation to your module and set parameter `usesConfig` to `true`.
 
