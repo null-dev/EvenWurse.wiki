@@ -20,7 +20,7 @@ You can specify module properties by adding the `@Module.ModuleInfo` annotation 
 * The `version` parameter specifies your module's version.
 * The `minVersion` parameter specifies the minimum EvenWurse version that your module will run on.
 * The `maxVersion` parameter specifies the maximum EvenWurse version that your module will run on.
-* The `usesConfig` parameter specifies whether or not your module will be using the configuration API.
+* The `usesConfig` parameter specifies whether or not your module will be using the [configuration API](https://github.com/null-dev/EvenWurse/wiki/Configuration-API).
 
 ## FAQ ##
 #### Can I include multiple commands and/or mods in a single JAR?
