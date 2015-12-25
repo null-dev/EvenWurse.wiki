@@ -33,5 +33,5 @@ Yep, just extend `Module` directly!
 Sure, you need to be in game though. Once you are in-game, execute the built in command: `.reload`.
 
 **NOTE:** In order for this to work, you must not have any references to your module when it is about to be reloaded (so don't store an instance of your module in some static variable or something)
-#### What happens when my module attempts to run on an unsupported version of EvenWurse
+#### What happens when my module attempts to run on an unsupported version of EvenWurse?
 The module will not be loaded. End of story. (Although if you have multiple modules in the same JAR file, the others will be loaded normally)
