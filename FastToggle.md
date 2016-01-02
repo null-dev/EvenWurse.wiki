@@ -50,4 +50,4 @@ This little part here will compare the speed of FastToggle to all the other ways
 (Total of 2 key presses, 1 click and a long time of finding a tiny button)
 
 ##### Verdict: #####
-FastToggle wins Wurst Search. In most cases, it would also win ClickGUI as binding a specific mod in the giant ClickGUI is usually slow and frustrating.
+FastToggle wins Wurst Search. In most cases, it would also win ClickGUI as finding a specific mod in the giant ClickGUI is usually slow and frustrating.
